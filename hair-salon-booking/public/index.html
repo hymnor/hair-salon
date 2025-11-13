@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Glow Hair Studio – Book an Appointment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Glow Hair Studio</h1>
+    <nav>
+      <a href="index.html" class="active">Book</a>
+      <a href="admin.html">Admin Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Book Your Appointment</h2>
+      <form id="bookingForm" class="form-grid">
+        <div>
+          <label for="customerName">Name *</label>
+          <input type="text" id="customerName" required />
+        </div>
+        <div>
+          <label for="customerPhone">Phone</label>
+          <input type="tel" id="customerPhone" />
+        </div>
+        <div>
+          <label for="customerEmail">Email</label>
+          <input type="email" id="customerEmail" />
+        </div>
+
+        <div>
+          <label for="serviceSelect">Service *</label>
+          <select id="serviceSelect" required></select>
+        </div>
+
+        <div>
+          <label for="staffSelect">Stylist *</label>
+          <select id="staffSelect" required></select>
+        </div>
+
+        <div>
+          <label for="date">Date *</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div>
+          <label for="time">Time *</label>
+          <input type="time" id="time" required />
+        </div>
+
+        <div class="full">
+          <label for="notes">Notes (optional)</label>
+          <textarea id="notes" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary full">Confirm Booking</button>
+      </form>
+
+      <p id="bookingMessage" class="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Services & Prices</h2>
+      <table id="servicesTable">
+        <thead>
+        <tr>
+          <th>Service</th>
+          <th>Duration</th>
+          <th>Price</th>
+        </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
